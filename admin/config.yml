@@ -1,3 +1,4 @@
+
 backend:
   name: turbo-github
   turbo_site_id: 75ad0948-b211-429d-ab7a-efc1cd137770
@@ -23,9 +24,24 @@ collections:
             widget: "list"
             fields:
               - { label: "Service Name", name: "name", widget: "string" }
+
               - { label: "Description", name: "description", widget: "text" }
-              - { label: "Icon (emoji or symbol)", name: "icon", widget: "string", required: false }
+
+              - label: "Service Icon"
+                name: "icon"
+                widget: "select"
+                options:
+                  - { label: "Desktop Monitor", value: "desktop" }
+                  - { label: "Laptop", value: "laptop" }
+                  - { label: "Printer", value: "printer" }
+                  - { label: "CCTV Camera", value: "cctv" }
+                  - { label: "Office Network", value: "network" }
+                  - { label: "Windows & Software", value: "software" }
+                default: "desktop"
+                required: true
+
               - { label: "Booking Service Name", name: "booking", widget: "string", hint: "Keep this matching the booking form option." }
+
               - { label: "Show on Website", name: "enabled", widget: "boolean", default: true }
 
   - name: "gallery"
