@@ -1,13 +1,13 @@
 backend:
   name: turbo-github
-  turbo_site_id: YOUR_TURBO_SITE_ID
+  turbo_site_id: 75ad0948-b211-429d-ab7a-efc1cd137770
   branch: main
 
 media_folder: "uploads"
 public_folder: "/uploads"
 
-site_url: https://magnificent-shortbread-98074e.netlify.app
-display_url: https://magnificent-shortbread-98074e.netlify.app
+site_url: https://afnan-it-solutions.netlify.app
+display_url: https://afnan-it-solutions.netlify.app
 
 collections:
   - name: "services"
