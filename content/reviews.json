@@ -11,6 +11,12 @@
       "customer": "Bulbul Hossain",
       "review": "আমার Laptop অনেক স্লো হয়ে গিয়েছিল। সার্ভিস নেওয়ার পর এখন ভালো পারফরম্যান্স পাচ্ছি। ধন্যবাদ AFNAN IT SOLUTIONS।",
       "service": "Laptop Servicing"
+    },
+    {
+      "enabled": true,
+      "review": "আমাদের CCTV Installation-এর কাজ সুন্দরভাবে সম্পন্ন হয়েছে। কাজের মান ও সার্ভিসে সন্তুষ্ট।",
+      "customer": "Shohel Rana",
+      "service": "CCTV Installation"
     }
   ]
 }
