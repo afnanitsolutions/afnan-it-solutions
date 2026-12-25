@@ -5,6 +5,12 @@
       "customer": "Sadia Sharmin",
       "review": "আমার Desktop-এর সমস্যা খুব সুন্দরভাবে সমাধান করে দিয়েছে। সার্ভিসের মান ভালো এবং কাজও হয়েছে দ্রুত ও যত্নসহকারে।",
       "service": "Desktop Service"
+    },
+    {
+      "enabled": true,
+      "customer": "Bulbul Hossain",
+      "review": "আমার Laptop অনেক স্লো হয়ে গিয়েছিল। সার্ভিস নেওয়ার পর এখন ভালো পারফরম্যান্স পাচ্ছি। ধন্যবাদ AFNAN IT SOLUTIONS।",
+      "service": "Laptop Servicing"
     }
   ]
 }
