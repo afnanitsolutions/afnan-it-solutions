@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="bn">
 <head>
@@ -9,596 +8,78 @@
 <title>AFNAN IT SOLUTIONS | Technology. Trust. Excellence.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
 <style>
-:root{
---blue:#0878d1;
---navy:#102d63;
---deep:#09204b;
---pale:#edf5ff;
---ink:#202633;
---muted:#687386;
---line:#dce7f5;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:85px}
-body{
-margin:0;background:#fbfdff;color:var(--ink);
-font-family:'Hind Siliguri',sans-serif;line-height:1.65
-}
-a{text-decoration:none;color:inherit}
-.wrap{width:min(1120px,91%);margin:auto}
-.top{
-background:var(--navy);color:white;text-align:center;
-padding:7px 12px;font-size:13px;font-weight:600
-}
-header{
-position:sticky;top:0;z-index:20;
-background:#ffffffed;backdrop-filter:blur(12px);
-box-shadow:0 3px 18px #102d6310
-}
-.nav{
-min-height:76px;display:flex;align-items:center;
-justify-content:space-between;gap:16px
-}
-.brand{display:flex;align-items:center;gap:11px}
-.brand-logo{width:58px;height:58px;object-fit:contain}
-.brand strong{display:block;font:800 16px Inter;color:var(--navy)}
-.brand small{display:block;color:var(--muted);font-size:11px}
-.links{
-display:flex;align-items:center;gap:18px;
-font-size:14px;font-weight:600
-}
-.links a:hover,.more{color:var(--blue)}
-.btn{
-display:inline-flex;justify-content:center;align-items:center;
-background:var(--navy);color:white;padding:12px 21px;
-border-radius:30px;font-weight:700;
-box-shadow:0 8px 20px #102d6329
-}
-.btn:hover{background:var(--blue)}
-.btn.outline{
-background:white;color:var(--navy);
-border:1px solid #cbdcf1;box-shadow:none
-}
-.menu{
-display:none;background:var(--pale);border:0;
-border-radius:10px;padding:8px 12px;
-color:var(--navy);font-size:22px
-}
-.hero{
-padding:66px 0 60px;
-background:linear-gradient(130deg,#eaf3ff,#f5f9ff 60%,#fff);
-position:relative;overflow:hidden
-}
-.heroGrid{
-display:grid;grid-template-columns:1.08fr .92fr;
-gap:42px;align-items:center
-}
-.pill{
-display:inline-block;padding:6px 14px;border-radius:30px;
-background:white;border:1px solid #d7e6f8;
-color:var(--navy);font-size:13px;font-weight:700
-}
-.hero h1{
-font-size:clamp(36px,5.2vw,59px);
-line-height:1.16;margin:18px 0 14px
-}
-.hero h1 em{font-style:normal;color:var(--blue)}
-.lead{color:#5e6a7d;font-size:17px;max-width:580px;margin:0 0 24px}
-.actions,.trust{display:flex;gap:12px;flex-wrap:wrap}
-.trust{margin-top:22px;font-size:13px;color:#526078;font-weight:600}
-.trust span:before{content:'✓';color:#159b69;margin-right:6px}
-.visual{
-min-height:345px;border-radius:30px;padding:23px;
-background:linear-gradient(145deg,var(--blue),var(--navy));
-display:grid;place-items:center;
-box-shadow:0 22px 48px #102d6333
-}
-.vcard{
-background:white;border-radius:23px;padding:25px;
-width:100%;max-width:365px;box-shadow:0 15px 35px #09204b22
-}
-.vicon,.ico{background:var(--pale);color:var(--navy);display:grid;place-items:center}
-.vicon{width:58px;height:58px;border-radius:18px;font-size:29px;margin-bottom:14px}
-.vcard h3{font-size:23px;margin:0 0 8px}
-.vcard p{font-size:14px;color:var(--muted);margin:0}
-.minis{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}
-.mini{
-background:#f2f7ff;border:1px solid #e0ebf8;
-border-radius:12px;padding:9px;font-size:12px;font-weight:700
-}
-.mini b{display:block;color:var(--blue);font:800 18px Inter}
-section{padding:70px 0}
-.head{text-align:center;max-width:690px;margin:0 auto 34px}
-.kicker{color:var(--blue);font-size:13px;font-weight:800}
-.head h2{font-size:clamp(27px,3.6vw,39px);line-height:1.25;margin:8px 0}
-.head p,.card p,.whycard p,.step p{color:var(--muted)}
-.cards,.whygrid,.gallery-grid,.review-grid{
-display:grid;grid-template-columns:repeat(3,1fr);gap:17px
-}
-.card,.whycard,.gallery-card,.review-card{
-border:1px solid var(--line);border-radius:18px;
-background:white;box-shadow:0 8px 24px #102d6308
-}
-.card,.whycard,.review-card{padding:22px}
-.card{transition:transform .2s ease,box-shadow .2s ease}
-.card:hover{transform:translateY(-3px);box-shadow:0 13px 28px #102d6312}
-.ico{width:50px;height:50px;border-radius:15px;margin-bottom:13px}
-.ico svg{
-width:29px;height:29px;display:block;
-stroke:currentColor;fill:none;stroke-width:1.8;
-stroke-linecap:round;stroke-linejoin:round
-}
-.card h3,.whycard h3{margin:0 0 6px}
-.card p,.whycard p{font-size:14px}
-.more{font-size:13px;font-weight:700}
-.why,.faq{background:#f1f7ff}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.step{text-align:center;padding:18px}
-.num{
-width:52px;height:52px;margin:auto;border-radius:17px;
-background:var(--navy);color:white;display:grid;
-place-items:center;font:800 19px Inter
-}
-.cta{
-margin:0 auto 65px;
-background:linear-gradient(110deg,var(--navy),var(--blue));
-color:white;border-radius:27px;padding:37px 40px;
-display:flex;justify-content:space-between;align-items:center;gap:22px
-}
-.cta h2{margin:0 0 6px}
-.cta p{margin:0;color:#e3f0ff}
-.cta .btn{background:white;color:var(--navy);white-space:nowrap}
-.faqs{max-width:800px;margin:auto}
-.faqs details{
-background:white;border:1px solid var(--line);
-border-radius:14px;margin:10px 0
-}
-.faqs summary{padding:15px 18px;cursor:pointer;font-weight:700}
-.answer{padding:0 18px 16px;color:var(--muted);font-size:14px}
-.gallery-card{overflow:hidden}
-.gallery-card img{width:100%;height:190px;object-fit:cover;display:block}
-.gtext{padding:17px}
-.review-card p{color:var(--muted)}
-.empty-content{color:var(--muted);text-align:center;padding:20px}
-footer{padding:42px 0 22px;background:white;border-top:1px solid var(--line)}
-.footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
-.about p,.contact,.flinks{color:var(--muted);font-size:14px}
-.ftitle{font-weight:800;margin-bottom:10px}
-.flinks{display:grid;gap:7px}
-.copy{
-text-align:center;border-top:1px solid var(--line);
-margin-top:27px;padding-top:17px;color:#8490a1;font-size:12px
-}
-.wa{
-position:fixed;right:18px;bottom:18px;z-index:30;
-width:57px;height:57px;border-radius:50%;
-display:grid;place-items:center;background:#19b86b;
-color:white;font:700 25px Inter
-}
-@media(max-width:800px){
-.nav{min-height:70px}
-.brand-logo{width:50px;height:50px}
-.menu{display:block}
-.links{
-display:none;position:absolute;top:70px;left:0;right:0;
-background:white;padding:16px 5%;
-box-shadow:0 12px 20px #102d6312;
-flex-direction:column;align-items:stretch
-}
-.links.show{display:flex}
-.heroGrid{grid-template-columns:1fr}
-.cards,.gallery-grid,.review-grid{grid-template-columns:repeat(2,1fr)}
-.whygrid{grid-template-columns:1fr}
-.steps{grid-template-columns:1fr}
-section{padding:54px 0}
-.cta{display:block;text-align:center;padding:28px}
-.cta .btn{margin-top:17px}
-.footgrid{grid-template-columns:1fr 1fr}
-.about{grid-column:1/-1}
-}
-@media(max-width:480px){
-.brand strong{font-size:13px}
-.brand-logo{width:45px;height:45px}
-.hero h1{font-size:36px}
-.lead{font-size:15px}
-.cards,.gallery-grid,.review-grid,.footgrid{grid-template-columns:1fr}
-.about{grid-column:auto}
-.card{padding:17px}
-.wa{width:52px;height:52px}
-}
+:root{--blue:#0878d1;--navy:#102d63;--deep:#09204b;--pale:#edf5ff;--ink:#202633;--muted:#687386;--line:#dce7f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:#fbfdff;color:var(--ink);font-family:'Hind Siliguri',sans-serif;line-height:1.65}a{text-decoration:none;color:inherit}.wrap{width:min(1120px,91%);margin:auto}
+.top{background:var(--navy);color:white;text-align:center;padding:7px 12px;font-size:13px;font-weight:600}
+header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(12px);box-shadow:0 3px 18px #102d6310}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:11px}.brand-logo{width:58px;height:58px;object-fit:contain}.brand strong{display:block;font:800 16px Inter;color:var(--navy)}.brand small{display:block;color:var(--muted);font-size:11px}.links{display:flex;align-items:center;gap:18px;font-size:14px;font-weight:600}.links a:hover,.more{color:var(--blue)}.btn{display:inline-flex;justify-content:center;align-items:center;background:var(--navy);color:white;padding:12px 21px;border-radius:30px;font-weight:700;box-shadow:0 8px 20px #102d6329}.btn:hover{background:var(--blue)}.btn.outline{background:white;color:var(--navy);border:1px solid #cbdcf1;box-shadow:none}.menu{display:none;background:var(--pale);border:0;border-radius:10px;padding:8px 12px;color:var(--navy);font-size:22px}
+.hero{padding:66px 0 60px;background:linear-gradient(130deg,#eaf3ff,#f5f9ff 60%,#fff);position:relative;overflow:hidden}.heroGrid{display:grid;grid-template-columns:1.08fr .92fr;gap:42px;align-items:center}.pill{display:inline-block;padding:6px 14px;border-radius:30px;background:white;border:1px solid #d7e6f8;color:var(--navy);font-size:13px;font-weight:700}.hero h1{font-size:clamp(36px,5.2vw,59px);line-height:1.16;margin:18px 0 14px}.hero h1 em{font-style:normal;color:var(--blue)}.lead{color:#5e6a7d;font-size:17px;max-width:580px;margin:0 0 24px}.actions,.trust{display:flex;gap:12px;flex-wrap:wrap}.trust{margin-top:22px;font-size:13px;color:#526078;font-weight:600}.trust span:before{content:'✓';color:#159b69;margin-right:6px}
+.visual{min-height:345px;border-radius:30px;padding:23px;background:linear-gradient(145deg,var(--blue),var(--navy));display:grid;place-items:center;box-shadow:0 22px 48px #102d6333}.vcard{background:white;border-radius:23px;padding:25px;width:100%;max-width:365px;box-shadow:0 15px 35px #09204b22}.vicon,.ico{background:var(--pale);color:var(--navy);display:grid;place-items:center}.vicon{width:58px;height:58px;border-radius:18px;font-size:29px;margin-bottom:14px}.vcard h3{font-size:23px;margin:0 0 8px}.vcard p{font-size:14px;color:var(--muted);margin:0}.minis{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}.mini{background:#f2f7ff;border:1px solid #e0ebf8;border-radius:12px;padding:9px;font-size:12px;font-weight:700}.mini b{display:block;color:var(--blue);font:800 18px Inter}
+section{padding:70px 0}.head{text-align:center;max-width:690px;margin:0 auto 34px}.kicker{color:var(--blue);font-size:13px;font-weight:800}.head h2{font-size:clamp(27px,3.6vw,39px);line-height:1.25;margin:8px 0}.head p,.card p,.whycard p,.step p{color:var(--muted)}.cards,.whygrid,.gallery-grid,.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card,.whycard,.gallery-card,.review-card{border:1px solid var(--line);border-radius:18px;background:white;box-shadow:0 8px 24px #102d6308}.card,.whycard,.review-card{padding:22px}.card{display:block;color:inherit;text-decoration:none;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease}.card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 13px 28px #102d6312;outline:2px solid #0878d1;outline-offset:3px}.ico{width:50px;height:50px;border-radius:15px;margin-bottom:13px}.ico svg{width:29px;height:29px;display:block;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.card h3,.whycard h3{margin:0 0 6px}.card p,.whycard p{font-size:14px}.more{font-size:13px;font-weight:700}.why,.faq{background:#f1f7ff}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{text-align:center;padding:18px}.num{width:52px;height:52px;margin:auto;border-radius:17px;background:var(--navy);color:white;display:grid;place-items:center;font:800 19px Inter}.cta{margin:0 auto 65px;background:linear-gradient(110deg,var(--navy),var(--blue));color:white;border-radius:27px;padding:37px 40px;display:flex;justify-content:space-between;align-items:center;gap:22px}.cta h2{margin:0 0 6px}.cta p{margin:0;color:#e3f0ff}.cta .btn{background:white;color:var(--navy);white-space:nowrap}.faqs{max-width:800px;margin:auto}.faqs details{background:white;border:1px solid var(--line);border-radius:14px;margin:10px 0}.faqs summary{padding:15px 18px;cursor:pointer;font-weight:700}.answer{padding:0 18px 16px;color:var(--muted);font-size:14px}
+.gallery-card{overflow:hidden}.gallery-card img{width:100%;height:190px;object-fit:cover;display:block}.gtext{padding:17px}.review-card p{color:var(--muted)}.empty-content{color:var(--muted);text-align:center;padding:20px}
+footer{padding:42px 0 22px;background:white;border-top:1px solid var(--line)}.footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}.about p,.contact,.flinks{color:var(--muted);font-size:14px}.ftitle{font-weight:800;margin-bottom:10px}.flinks{display:grid;gap:7px}.copy{text-align:center;border-top:1px solid var(--line);margin-top:27px;padding-top:17px;color:#8490a1;font-size:12px}.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:57px;height:57px;border-radius:50%;display:grid;place-items:center;background:#19b86b;color:white;font:700 25px Inter}
+@media(max-width:800px){.nav{min-height:70px}.brand-logo{width:50px;height:50px}.menu{display:block}.links{display:none;position:absolute;top:70px;left:0;right:0;background:white;padding:16px 5%;box-shadow:0 12px 20px #102d6312;flex-direction:column;align-items:stretch}.links.show{display:flex}.heroGrid{grid-template-columns:1fr}.cards,.gallery-grid,.review-grid{grid-template-columns:repeat(2,1fr)}.whygrid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}section{padding:54px 0}.cta{display:block;text-align:center;padding:28px}.cta .btn{margin-top:17px}.footgrid{grid-template-columns:1fr 1fr}.about{grid-column:1/-1}}
+@media(max-width:480px){.brand strong{font-size:13px}.brand-logo{width:45px;height:45px}.hero h1{font-size:36px}.lead{font-size:15px}.cards,.gallery-grid,.review-grid,.footgrid{grid-template-columns:1fr}.about{grid-column:auto}.card{padding:17px}.wa{width:52px;height:52px}}
 </style>
 </head>
-
 <body>
 <div class="top">ঢাকায় বাসা ও অফিসে IT সার্ভিস — কল বা WhatsApp-এ বুক করুন</div>
-
-<header>
-<div class="wrap nav">
-<a class="brand" href="#home">
-<img class="brand-logo" src="uploads/afnan-logo.png" alt="AFNAN IT SOLUTIONS Logo">
-<span>
-<strong>AFNAN IT SOLUTIONS</strong>
-<small>Technology. Trust. Excellence.</small>
-</span>
-</a>
-
+<header><div class="wrap nav">
+<a class="brand" href="#home"><img class="brand-logo" src="uploads/afnan-logo.png" alt="AFNAN IT SOLUTIONS Logo"><span><strong>AFNAN IT SOLUTIONS</strong><small>Technology. Trust. Excellence.</small></span></a>
 <button class="menu" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('show')">☰</button>
-
-<nav class="links">
-<a href="#home">হোম</a>
-<a href="#services">সার্ভিস</a>
-<a href="#why">কেন AFNAN</a>
-<a href="#how">কীভাবে কাজ করি</a>
-<a href="#gallery">গ্যালারি</a>
-<a href="#reviews">রিভিউ</a>
-<a href="#faq">FAQ</a>
-<a class="btn" href="booking.html?service=General%20Inquiry">সার্ভিস বুক করুন</a>
-</nav>
-</div>
-</header>
-
+<nav class="links"><a href="#home">হোম</a><a href="#services">সার্ভিস</a><a href="#why">কেন AFNAN</a><a href="#how">কীভাবে কাজ করি</a><a href="#gallery">গ্যালারি</a><a href="#reviews">রিভিউ</a><a href="#faq">FAQ</a><a class="btn" href="booking.html?service=General%20Inquiry">সার্ভিস বুক করুন</a></nav>
+</div></header>
 <main>
-<div class="hero" id="home">
-<div class="wrap heroGrid">
-<div>
-<span class="pill">Home &amp; Office IT Services</span>
-<h1>এখন IT সমস্যার <em>নির্ভরযোগ্য সমাধান</em> আপনার হাতেই!</h1>
-<p class="lead">Desktop, Laptop, Printer, CCTV এবং Office Networking — আপনার বাসা ও অফিসের প্রয়োজনীয় IT সাপোর্ট এক জায়গায়।</p>
-<div class="actions">
-<a class="btn" href="booking.html?service=General%20Inquiry">এখনই সার্ভিস বুক করুন →</a>
-<a class="btn outline" href="tel:+8801322315177">☎ কল করুন</a>
-</div>
-<div class="trust">
-<span>বাসা ও অফিসে সার্ভিস</span>
-<span>সরাসরি যোগাযোগ</span>
-<span>ঢাকা</span>
-</div>
-</div>
-
-<div class="visual">
-<div class="vcard">
-<div class="vicon">⌘</div>
-<h3>আপনার IT Support Partner</h3>
-<p>দ্রুত যোগাযোগ, প্রয়োজন বুঝে সার্ভিস এবং দায়িত্বশীল টেকনিক্যাল সাপোর্ট।</p>
-<div class="minis">
-<div class="mini"><b>01</b>Computer Repair</div>
-<div class="mini"><b>02</b>Printer Service</div>
-<div class="mini"><b>03</b>CCTV Setup</div>
-<div class="mini"><b>04</b>Office Network</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-
-<section class="services" id="services">
-<div class="wrap">
-<div class="head">
-<div class="kicker">OUR SERVICES</div>
-<h2>আমাদের IT সার্ভিসসমূহ</h2>
-<p>আপনার প্রয়োজন অনুযায়ী বাসা ও অফিসের জন্য বিভিন্ন ধরনের IT সার্ভিস।</p>
-</div>
-<div class="cards" id="services-list">
-<p>সার্ভিস লোড হচ্ছে...</p>
-</div>
-</div>
-</section>
-
-<section id="gallery">
-<div class="wrap">
-<div class="head">
-<div class="kicker">OUR WORK</div>
-<h2>আমাদের কাজের ছবি</h2>
-<p>বাস্তব কাজের ছবি ও Before / After আপডেট।</p>
-</div>
-<div class="gallery-grid" id="gallery-list">
-<p class="empty-content">কাজের ছবি শিগগিরই যোগ করা হবে।</p>
-</div>
-</div>
-</section>
-
-<section id="reviews">
-<div class="wrap">
-<div class="head">
-<div class="kicker">CUSTOMER REVIEWS</div>
-<h2>গ্রাহকের মতামত</h2>
-<p>বাস্তব গ্রাহকের অভিজ্ঞতা।</p>
-</div>
-<div class="review-grid" id="reviews-list">
-<p class="empty-content">গ্রাহকের মতামত শিগগিরই যোগ করা হবে।</p>
-</div>
-</div>
-</section>
-
-<section class="why" id="why">
-<div class="wrap">
-<div class="head">
-<div class="kicker">WHY CHOOSE AFNAN</div>
-<h2>কেন AFNAN বেছে নেবেন?</h2>
-<p>সার্ভিসের প্রতিটি ধাপে স্বচ্ছ যোগাযোগ ও দায়িত্বশীল কাজের প্রতিশ্রুতি।</p>
-</div>
-<div class="whygrid">
-<div class="whycard">
-<div class="ico">✓</div>
-<h3>প্রয়োজনভিত্তিক সমাধান</h3>
-<p>সমস্যা বুঝে উপযুক্ত সার্ভিস ও করণীয় সম্পর্কে জানানো হয়।</p>
-</div>
-<div class="whycard">
-<div class="ico">♡</div>
-<h3>গ্রাহককে গুরুত্ব</h3>
-<p>আপনার সময়, প্রয়োজন ও বাজেটকে গুরুত্ব দিয়ে যোগাযোগ করা হয়।</p>
-</div>
-<div class="whycard">
-<div class="ico">⌂</div>
-<h3>Home &amp; Office Support</h3>
-<p>প্রয়োজন অনুযায়ী বাসা ও অফিসে IT সার্ভিস নেওয়ার সুযোগ।</p>
-</div>
-</div>
-</div>
-</section>
-
-<section id="how">
-<div class="wrap">
-<div class="head">
-<div class="kicker">HOW IT WORKS</div>
-<h2>সার্ভিস নেওয়ার সহজ ৩টি ধাপ</h2>
-<p>কয়েকটি সহজ ধাপেই আপনার সার্ভিসের অনুরোধ পাঠিয়ে দিন।</p>
-</div>
-<div class="steps">
-<div class="step">
-<div class="num">01</div>
-<h3>যোগাযোগ করুন</h3>
-<p>কল বা WhatsApp-এ আপনার সমস্যাটি জানান।</p>
-</div>
-<div class="step">
-<div class="num">02</div>
-<h3>প্রয়োজন বুঝুন</h3>
-<p>সার্ভিসের ধরন, লোকেশন ও সম্ভাব্য খরচ নিয়ে কথা বলুন।</p>
-</div>
-<div class="step">
-<div class="num">03</div>
-<h3>সার্ভিস নিশ্চিত করুন</h3>
-<p>সময় ও কাজের বিষয়টি নিশ্চিত করে পরবর্তী ধাপে যান।</p>
-</div>
-</div>
-</div>
-</section>
-
-<div class="wrap">
-<div class="cta">
-<div>
-<h2>আপনার IT সমস্যায় সহায়তা প্রয়োজন?</h2>
-<p>এখনই AFNAN IT SOLUTIONS-এর সাথে যোগাযোগ করুন।</p>
-</div>
-<a class="btn" href="https://wa.me/8801322315177?text=Assalamu%20Alaikum%2C%20AFNAN%20IT%20SOLUTIONS.">WhatsApp-এ বুক করুন →</a>
-</div>
-</div>
-
-<section class="faq" id="faq">
-<div class="wrap">
-<div class="head">
-<div class="kicker">FAQ</div>
-<h2>প্রশ্ন ও উত্তর</h2>
-<p>সার্ভিস নেওয়ার আগে জেনে নিন প্রয়োজনীয় তথ্য।</p>
-</div>
-<div class="faqs">
-<details>
-<summary>কীভাবে সার্ভিস বুক করব?</summary>
-<div class="answer">WhatsApp বা ফোনে যোগাযোগ করে সমস্যার বিবরণ, এলাকা এবং সুবিধাজনক সময় জানান।</div>
-</details>
-<details>
-<summary>বাসা ও অফিসে কি সার্ভিস পাওয়া যাবে?</summary>
-<div class="answer">হ্যাঁ, সার্ভিসের ধরন ও লোকেশন অনুযায়ী বাসা এবং অফিসে সার্ভিসের ব্যবস্থা করা যায়।</div>
-</details>
-<details>
-<summary>সার্ভিস চার্জ কত?</summary>
-<div class="answer">সমস্যা, কাজের ধরন, প্রয়োজনীয় যন্ত্রাংশ ও লোকেশন অনুযায়ী খরচ ভিন্ন হতে পারে। কাজ শুরুর আগে বিস্তারিত জেনে নিন।</div>
-</details>
-<details>
-<summary>কোন কোন এলাকায় সার্ভিস পাওয়া যাবে?</summary>
-<div class="answer">ঢাকার বিভিন্ন এলাকায় সার্ভিসের সুযোগ ও সময় জানতে WhatsApp-এ আপনার লোকেশন পাঠান।</div>
-</details>
-<details>
-<summary>জরুরি প্রয়োজনে কীভাবে যোগাযোগ করব?</summary>
-<div class="answer">দ্রুত যোগাযোগের জন্য 01322-315177 নম্বরে কল করুন অথবা WhatsApp করুন।</div>
-</details>
-</div>
-</div>
-</section>
+<div class="hero" id="home"><div class="wrap heroGrid"><div><span class="pill">Home &amp; Office IT Services</span><h1>এখন IT সমস্যার <em>নির্ভরযোগ্য সমাধান</em> আপনার হাতেই!</h1><p class="lead">Desktop, Laptop, Printer, CCTV এবং Office Networking — আপনার বাসা ও অফিসের প্রয়োজনীয় IT সাপোর্ট এক জায়গায়।</p><div class="actions"><a class="btn" href="booking.html?service=General%20Inquiry">এখনই সার্ভিস বুক করুন →</a><a class="btn outline" href="tel:+8801322315177">☎ কল করুন</a></div><div class="trust"><span>বাসা ও অফিসে সার্ভিস</span><span>সরাসরি যোগাযোগ</span><span>ঢাকা</span></div></div>
+<div class="visual"><div class="vcard"><div class="vicon">⌘</div><h3>আপনার IT Support Partner</h3><p>দ্রুত যোগাযোগ, প্রয়োজন বুঝে সার্ভিস এবং দায়িত্বশীল টেকনিক্যাল সাপোর্ট।</p><div class="minis"><div class="mini"><b>01</b>Computer Repair</div><div class="mini"><b>02</b>Printer Service</div><div class="mini"><b>03</b>CCTV Setup</div><div class="mini"><b>04</b>Office Network</div></div></div></div></div></div>
+<section class="services" id="services"><div class="wrap"><div class="head"><div class="kicker">OUR SERVICES</div><h2>আমাদের IT সার্ভিসসমূহ</h2><p>আপনার প্রয়োজন অনুযায়ী বাসা ও অফিসের জন্য বিভিন্ন ধরনের IT সার্ভিস।</p></div><div class="cards" id="services-list"><p>সার্ভিস লোড হচ্ছে...</p></div></div></section>
+<section id="gallery"><div class="wrap"><div class="head"><div class="kicker">OUR WORK</div><h2>আমাদের কাজের ছবি</h2><p>বাস্তব কাজের ছবি ও Before / After আপডেট।</p></div><div class="gallery-grid" id="gallery-list"><p class="empty-content">কাজের ছবি শিগগিরই যোগ করা হবে।</p></div></div></section>
+<section id="reviews"><div class="wrap"><div class="head"><div class="kicker">CUSTOMER REVIEWS</div><h2>গ্রাহকের মতামত</h2><p>বাস্তব গ্রাহকের অভিজ্ঞতা।</p></div><div class="review-grid" id="reviews-list"><p class="empty-content">গ্রাহকের মতামত শিগগিরই যোগ করা হবে।</p></div></div></section>
+<section class="why" id="why"><div class="wrap"><div class="head"><div class="kicker">WHY CHOOSE AFNAN</div><h2>কেন AFNAN বেছে নেবেন?</h2><p>সার্ভিসের প্রতিটি ধাপে স্বচ্ছ যোগাযোগ ও দায়িত্বশীল কাজের প্রতিশ্রুতি।</p></div><div class="whygrid"><div class="whycard"><div class="ico">✓</div><h3>প্রয়োজনভিত্তিক সমাধান</h3><p>সমস্যা বুঝে উপযুক্ত সার্ভিস ও করণীয় সম্পর্কে জানানো হয়।</p></div><div class="whycard"><div class="ico">♡</div><h3>গ্রাহককে গুরুত্ব</h3><p>আপনার সময়, প্রয়োজন ও বাজেটকে গুরুত্ব দিয়ে যোগাযোগ করা হয়।</p></div><div class="whycard"><div class="ico">⌂</div><h3>Home &amp; Office Support</h3><p>প্রয়োজন অনুযায়ী বাসা ও অফিসে IT সার্ভিস নেওয়ার সুযোগ।</p></div></div></div></section>
+<section id="how"><div class="wrap"><div class="head"><div class="kicker">HOW IT WORKS</div><h2>সার্ভিস নেওয়ার সহজ ৩টি ধাপ</h2><p>কয়েকটি সহজ ধাপেই আপনার সার্ভিসের অনুরোধ পাঠিয়ে দিন।</p></div><div class="steps"><div class="step"><div class="num">01</div><h3>যোগাযোগ করুন</h3><p>কল বা WhatsApp-এ আপনার সমস্যাটি জানান।</p></div><div class="step"><div class="num">02</div><h3>প্রয়োজন বুঝুন</h3><p>সার্ভিসের ধরন, লোকেশন ও সম্ভাব্য খরচ নিয়ে কথা বলুন।</p></div><div class="step"><div class="num">03</div><h3>সার্ভিস নিশ্চিত করুন</h3><p>সময় ও কাজের বিষয়টি নিশ্চিত করে পরবর্তী ধাপে যান।</p></div></div></div></section>
+<div class="wrap"><div class="cta"><div><h2>আপনার IT সমস্যায় সহায়তা প্রয়োজন?</h2><p>এখনই AFNAN IT SOLUTIONS-এর সাথে যোগাযোগ করুন।</p></div><a class="btn" href="https://wa.me/8801322315177?text=Assalamu%20Alaikum%2C%20AFNAN%20IT%20SOLUTIONS.">WhatsApp-এ বুক করুন →</a></div></div>
+<section class="faq" id="faq"><div class="wrap"><div class="head"><div class="kicker">FAQ</div><h2>প্রশ্ন ও উত্তর</h2><p>সার্ভিস নেওয়ার আগে জেনে নিন প্রয়োজনীয় তথ্য।</p></div><div class="faqs"><details><summary>কীভাবে সার্ভিস বুক করব?</summary><div class="answer">WhatsApp বা ফোনে যোগাযোগ করে সমস্যার বিবরণ, এলাকা এবং সুবিধাজনক সময় জানান।</div></details><details><summary>বাসা ও অফিসে কি সার্ভিস পাওয়া যাবে?</summary><div class="answer">হ্যাঁ, সার্ভিসের ধরন ও লোকেশন অনুযায়ী বাসা এবং অফিসে সার্ভিসের ব্যবস্থা করা যায়।</div></details><details><summary>সার্ভিস চার্জ কত?</summary><div class="answer">সমস্যা, কাজের ধরন, প্রয়োজনীয় যন্ত্রাংশ ও লোকেশন অনুযায়ী খরচ ভিন্ন হতে পারে। কাজ শুরুর আগে বিস্তারিত জেনে নিন।</div></details><details><summary>কোন কোন এলাকায় সার্ভিস পাওয়া যাবে?</summary><div class="answer">ঢাকার বিভিন্ন এলাকায় সার্ভিসের সুযোগ ও সময় জানতে WhatsApp-এ আপনার লোকেশন পাঠান।</div></details><details><summary>জরুরি প্রয়োজনে কীভাবে যোগাযোগ করব?</summary><div class="answer">দ্রুত যোগাযোগের জন্য 01322-315177 নম্বরে কল করুন অথবা WhatsApp করুন।</div></details></div></div></section>
 </main>
-
-<footer>
-<div class="wrap">
-<div class="footgrid">
-<div class="about">
-<a class="brand" href="#home">
-<img class="brand-logo" src="uploads/afnan-logo.png" alt="AFNAN IT SOLUTIONS Logo">
-<span>
-<strong>AFNAN IT SOLUTIONS</strong>
-<small>Technology. Trust. Excellence.</small>
-</span>
-</a>
-<p>বাসা ও অফিসের Desktop, Laptop, Printer, CCTV এবং Networking সার্ভিসের জন্য আপনার IT Support Partner.</p>
-</div>
-<div>
-<div class="ftitle">Quick Links</div>
-<div class="flinks">
-<a href="#home">হোম</a>
-<a href="#services">আমাদের সার্ভিস</a>
-<a href="#why">কেন AFNAN</a>
-<a href="#gallery">কাজের ছবি</a>
-<a href="#reviews">রিভিউ</a>
-<a href="#faq">প্রশ্ন ও উত্তর</a>
-</div>
-</div>
-<div>
-<div class="ftitle">যোগাযোগ</div>
-<div class="contact">Call / WhatsApp: 01322-315177</div>
-<div class="contact">Service Area: Dhaka</div>
-<a class="more" href="https://wa.me/8801322315177">WhatsApp-এ মেসেজ করুন →</a>
-</div>
-</div>
-<div class="copy">
-© <span id="year"></span> AFNAN IT SOLUTIONS. All rights reserved.<br>
-Technology. Trust. Excellence.
-</div>
-</div>
-</footer>
-
+<footer><div class="wrap"><div class="footgrid"><div class="about"><a class="brand" href="#home"><img class="brand-logo" src="uploads/afnan-logo.png" alt="AFNAN IT SOLUTIONS Logo"><span><strong>AFNAN IT SOLUTIONS</strong><small>Technology. Trust. Excellence.</small></span></a><p>বাসা ও অফিসের Desktop, Laptop, Printer, CCTV এবং Networking সার্ভিসের জন্য আপনার IT Support Partner.</p></div><div><div class="ftitle">Quick Links</div><div class="flinks"><a href="#home">হোম</a><a href="#services">আমাদের সার্ভিস</a><a href="#why">কেন AFNAN</a><a href="#gallery">কাজের ছবি</a><a href="#reviews">রিভিউ</a><a href="#faq">প্রশ্ন ও উত্তর</a></div></div><div><div class="ftitle">যোগাযোগ</div><div class="contact">Call / WhatsApp: 01322-315177</div><div class="contact">Service Area: Dhaka</div><a class="more" href="https://wa.me/8801322315177">WhatsApp-এ মেসেজ করুন →</a></div></div><div class="copy">© <span id="year"></span> AFNAN IT SOLUTIONS. All rights reserved.<br>Technology. Trust. Excellence.</div></div></footer>
 <a class="wa" aria-label="WhatsApp chat" href="https://wa.me/8801322315177?text=Assalamu%20Alaikum%2C%20AFNAN%20IT%20SOLUTIONS.">◉</a>
-
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 
-/* Service SVG Icon Library */
+/* Fixed SVG icon library: CMS icon values select one of these safe, built-in icons. */
 const SERVICE_ICONS={
-
-desktop:`<svg viewBox="0 0 24 24" aria-hidden="true">
-<rect x="3" y="3" width="18" height="13" rx="1.8"/>
-<path d="M8 21h8M12 16v5M8 8h8M8 11h5"/>
-</svg>`,
-
-laptop:`<svg viewBox="0 0 24 24" aria-hidden="true">
-<rect x="5" y="3" width="14" height="14" rx="1.8"/>
-<path d="M2 20h20l-2 2H4l-2-2Z"/>
-</svg>`,
-
-printer:`<svg viewBox="0 0 24 24" aria-hidden="true">
-<path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
-<path d="M7 14h10v7H7zM17 11h.01"/>
-</svg>`,
-
-cctv:`<svg viewBox="0 0 24 24" aria-hidden="true">
-<path d="m3 10 12-5 4 7-12 5-4-7Z"/>
-<path d="m15 8 3-2 3 5-3 2M7 17l-2 4M12 15l2 4M5 10l2 4"/>
-</svg>`,
-
-network:`<svg viewBox="0 0 24 24" aria-hidden="true">
-<rect x="9" y="2" width="6" height="5" rx="1"/>
-<rect x="2" y="17" width="6" height="5" rx="1"/>
-<rect x="16" y="17" width="6" height="5" rx="1"/>
-<path d="M12 7v5M5 17v-5h14v5"/>
-</svg>`,
-
-software:`<svg viewBox="0 0 24 24" aria-hidden="true">
-<rect x="2.5" y="3" width="14" height="12" rx="1.5"/>
-<path d="M7 21h5M9.5 15v6"/>
-<circle cx="18" cy="16.5" r="3.5"/>
-<path d="m18 11.5.8 1.3M22.2 14l-1.5.3M21 19.5l-1.2-.9M15 19.5l1.2-.9M13.8 14l1.5.3"/>
-</svg>`
+ desktop:`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="13" rx="1.8"/><path d="M8 21h8M12 16v5M8 8h8M8 11h5"/></svg>`,
+ laptop:`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="1.8"/><path d="M2 20h20l-2 2H4l-2-2Z"/></svg>`,
+ printer:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M7 14h10v7H7zM17 11h.01"/></svg>`,
+ cctv:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 12-5 4 7-12 5-4-7Z"/><path d="m15 8 3-2 3 5-3 2M7 17l-2 4M12 15l2 4M5 10l2 4"/></svg>`,
+ network:`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-5h14v5"/></svg>`,
+ software:`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="3" width="14" height="12" rx="1.5"/><path d="M7 21h5M9.5 15v6"/><circle cx="18" cy="16.5" r="3.5"/><path d="m18 11.5.8 1.3M22.2 14l-1.5.3M21 19.5l-1.2-.9M15 19.5l1.2-.9M13.8 14l1.5.3"/></svg>`
 };
 
-/* CMS icon value/name matching */
 function getServiceIcon(item){
-const raw=String(item.icon||'').trim().toLowerCase();
-const name=String(item.name||'').toLowerCase();
-
-const aliases={
-'▣':'desktop',
-'▱':'laptop',
-'▤':'printer',
-'◉':'cctv',
-'⌁':'network',
-'⚙':'software',
-'monitor':'desktop',
-'desktop monitor':'desktop',
-'desktop repair':'desktop',
-'laptop repair':'laptop',
-'printer service':'printer',
-'cctv installation':'cctv',
-'office networking':'network',
-'windows & software':'software',
-'windows and software':'software'
-};
-
-const key=SERVICE_ICONS[raw]?raw:(aliases[raw]||aliases[name]||raw);
-return SERVICE_ICONS[key]||SERVICE_ICONS.desktop;
+ const raw=String(item.icon||'').trim().toLowerCase();
+ const name=String(item.name||'').toLowerCase();
+ const aliases={
+  '▣':'desktop','▱':'laptop','▤':'printer','◉':'cctv','⌁':'network','⚙':'software',
+  'monitor':'desktop','desktop monitor':'desktop','desktop repair':'desktop',
+  'laptop repair':'laptop','printer service':'printer','cctv installation':'cctv',
+  'office networking':'network','windows & software':'software','windows and software':'software'
+ };
+ const key=SERVICE_ICONS[raw]?raw:(aliases[raw]||aliases[name]||raw);
+ return SERVICE_ICONS[key]||SERVICE_ICONS.desktop;
 }
-
 async function loadEditableContent(){
-
-const read=async file=>{
-try{
-const r=await fetch(file+'?v='+Date.now());
-if(!r.ok)throw new Error(file);
-return await r.json();
-}catch(e){
-console.warn(e);
-return {items:[]};
+ const read=async file=>{try{const r=await fetch(file+'?v='+Date.now());if(!r.ok)throw new Error(file);return await r.json()}catch(e){console.warn(e);return {items:[]}}};
+ const s=await read('content/services.json'),sr=document.getElementById('services-list');
+ if(sr){const a=(s.items||[]).filter(x=>x.enabled!==false);sr.innerHTML=a.length?a.map(x=>`<a class="card" href="booking.html?service=${encodeURIComponent(x.booking||x.name||'')}" aria-label="${attr(x.name||'')} সার্ভিস বুক করুন"><div class="ico">${getServiceIcon(x)}</div><h3>${esc(x.name||'')}</h3><p>${esc(x.description||'')}</p><span class="more">বুকিং করতে ক্লিক করুন →</span></a>`).join(''):'<p class="empty-content">এখনো কোনো সার্ভিস যোগ করা হয়নি।</p>'}
+ const g=await read('content/gallery.json'),gr=document.getElementById('gallery-list');
+ if(gr){const a=(g.items||[]).filter(x=>x.enabled!==false&&x.image);gr.innerHTML=a.length?a.map(x=>`<article class="gallery-card"><img src="${attr(x.image)}" alt="${attr(x.title||'AFNAN IT SOLUTIONS কাজ')}"><div class="gtext"><strong>${esc(x.title||'')}</strong><p>${esc(x.caption||'')}</p></div></article>`).join(''):'<p class="empty-content">কাজের ছবি শিগগিরই যোগ করা হবে।</p>'}
+ const r=await read('content/reviews.json'),rr=document.getElementById('reviews-list');
+ if(rr){const a=(r.items||[]).filter(x=>x.enabled!==false&&x.review);rr.innerHTML=a.length?a.map(x=>`<article class="review-card"><div aria-label="5 stars">★★★★★</div><p>“${esc(x.review||'')}”</p><strong>${esc(x.customer||'')}</strong><small> · ${esc(x.service||'')}</small></article>`).join(''):'<p class="empty-content">গ্রাহকের বাস্তব মতামত এখানে যোগ করা হবে।</p>'}
 }
-};
-
-const s=await read('content/services.json');
-const sr=document.getElementById('services-list');
-
-if(sr){
-const a=(s.items||[]).filter(x=>x.enabled!==false);
-
-sr.innerHTML=a.length?a.map(x=>`
-<article class="card">
-<div class="ico">${getServiceIcon(x)}</div>
-<h3>${esc(x.name||'')}</h3>
-<p>${esc(x.description||'')}</p>
-<a class="more" href="booking.html?service=${encodeURIComponent(x.booking||x.name||'')}">বিস্তারিত / বুকিং →</a>
-</article>
-`).join(''):'<p class="empty-content">এখনো কোনো সার্ভিস যোগ করা হয়নি।</p>';
-}
-
-const g=await read('content/gallery.json');
-const gr=document.getElementById('gallery-list');
-
-if(gr){
-const a=(g.items||[]).filter(x=>x.enabled!==false&&x.image);
-
-gr.innerHTML=a.length?a.map(x=>`
-<article class="gallery-card">
-<img src="${attr(x.image)}" alt="${attr(x.title||'AFNAN IT SOLUTIONS কাজ')}">
-<div class="gtext">
-<strong>${esc(x.title||'')}</strong>
-<p>${esc(x.caption||'')}</p>
-</div>
-</article>
-`).join(''):'<p class="empty-content">কাজের ছবি শিগগিরই যোগ করা হবে।</p>';
-}
-
-const r=await read('content/reviews.json');
-const rr=document.getElementById('reviews-list');
-
-if(rr){
-const a=(r.items||[]).filter(x=>x.enabled!==false&&x.review);
-
-rr.innerHTML=a.length?a.map(x=>`
-<article class="review-card">
-<div aria-label="5 stars">★★★★★</div>
-<p>“${esc(x.review||'')}”</p>
-<strong>${esc(x.customer||'')}</strong>
-<small> · ${esc(x.service||'')}</small>
-</article>
-`).join(''):'<p class="empty-content">গ্রাহকের বাস্তব মতামত এখানে যোগ করা হবে।</p>';
-}
-}
-
-function esc(v){
-return String(v).replace(/[&<>"']/g,c=>({
-'&':'&amp;',
-'<':'&lt;',
-'>':'&gt;',
-'"':'&quot;',
-"'":'&#39;'
-}[c]));
-}
-
+function esc(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function attr(v){return esc(v)}
-
 loadEditableContent();
-
-document.querySelectorAll('.links a').forEach(a=>{
-a.addEventListener('click',()=>{
-document.querySelector('.links').classList.remove('show');
-});
-});
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('show')));
 </script>
 </body>
 </html>
