@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#d92378">
+<meta name="description" content="AFNAN IT SOLUTIONS service booking form.">
+<title>Service Booking | AFNAN IT SOLUTIONS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#d92378;--deep:#b81762;--pale:#fff0f6;--ink:#24212a;--muted:#716b75;--line:#f1e3ea}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#fff3f8,#fffdfb 65%);font-family:'Hind Siliguri',sans-serif;color:var(--ink);line-height:1.6;min-height:100vh}
+.wrap{width:min(760px,92%);margin:auto}.top{background:#fff4d7;color:#76551c;text-align:center;padding:7px;font-size:13px;font-weight:600}
+header{background:#ffffffed;border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}.mark{width:43px;height:43px;background:#14233b;color:#fff;border-radius:13px;display:grid;place-items:center;font:800 22px Inter}.brand strong{display:block;font:800 15px Inter}.brand small{display:block;color:#777;font-size:11px}.back{color:var(--pink);font-weight:700;text-decoration:none;font-size:14px}
+main{padding:42px 0 60px}.intro{text-align:center;margin-bottom:23px}.pill{display:inline-block;background:white;border:1px solid #f2d3e1;color:var(--pink);border-radius:30px;padding:5px 13px;font-size:13px;font-weight:700}.intro h1{font-size:clamp(29px,5vw,40px);line-height:1.2;margin:13px 0 7px}.intro p{color:var(--muted);margin:0}
+.formbox{background:white;border:1px solid var(--line);border-radius:23px;padding:clamp(20px,5vw,34px);box-shadow:0 16px 40px #4a1c310d}.formbox h2{font-size:21px;margin:0 0 5px}.hint{font-size:13px;color:var(--muted);margin:0 0 22px}
+label{display:block;font-weight:700;font-size:14px;margin:14px 0 6px}.required{color:var(--pink)}input,select,textarea{width:100%;border:1px solid #e9dce3;border-radius:12px;padding:13px 14px;font:16px 'Hind Siliguri',sans-serif;color:var(--ink);background:#fffdfd;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--pink);box-shadow:0 0 0 3px #d9237818}textarea{min-height:105px;resize:vertical}.row{display:grid;grid-template-columns:1fr 1fr;gap:13px}.btn{border:0;width:100%;display:flex;justify-content:center;align-items:center;gap:8px;background:var(--pink);color:white;padding:14px 20px;border-radius:30px;font:700 16px 'Hind Siliguri',sans-serif;margin-top:22px;cursor:pointer;box-shadow:0 8px 20px #d9237829}.btn:hover{background:var(--deep)}.privacy{font-size:12px;color:#817985;text-align:center;margin:12px 0 0}.note{background:var(--pale);border-radius:13px;padding:12px 14px;font-size:13px;color:#795268;margin-top:17px}
+footer{text-align:center;color:#8b848c;font-size:12px;padding:0 0 25px}
+@media(max-width:520px){.row{grid-template-columns:1fr;gap:0}.nav{height:65px}.brand strong{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="top">AFNAN IT SOLUTIONS — Home &amp; Office IT Services</div>
+<header><div class="wrap nav"><a class="brand" href="index.html"><span class="mark">A</span><span><strong>AFNAN IT SOLUTIONS</strong><small>Technology. Trust. Excellence.</small></span></a><a class="back" href="index.html">← হোম পেজে ফিরুন</a></div></header>
+<main class="wrap">
+<div class="intro"><span class="pill">SERVICE REQUEST</span><h1>সার্ভিস বুকিং ফর্ম</h1><p>নিচের তথ্যগুলো দিন। Submit করলে WhatsApp-এ আপনার বুকিং মেসেজ তৈরি হবে।</p></div>
+<div class="formbox">
+<h2>আপনার তথ্য দিন</h2><p class="hint">সঠিক তথ্য দিলে দ্রুত যোগাযোগ করা সহজ হবে।</p>
+<form id="bookingForm">
+<label for="service">কোন সার্ভিসটি প্রয়োজন? <span class="required">*</span></label>
+<select id="service" name="service" required>
+<option value="">সার্ভিস নির্বাচন করুন</option>
+<option>Desktop Repair</option><option>Laptop Repair</option><option>Printer Service</option><option>CCTV Installation</option><option>Office Networking</option><option>Windows &amp; Software</option><option>Other IT Support</option>
+</select>
+<div class="row">
+<div><label for="name">আপনার নাম <span class="required">*</span></label><input id="name" name="name" autocomplete="name" placeholder="আপনার নাম" required></div>
+<div><label for="phone">মোবাইল নম্বর <span class="required">*</span></label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX" required></div>
+</div>
+<label for="area">আপনার এলাকা <span class="required">*</span></label><input id="area" name="area" placeholder="যেমন: Uttara, Dhaka" required>
+<label for="details">সমস্যার বিবরণ</label><textarea id="details" name="details" placeholder="কী সমস্যা হচ্ছে সংক্ষেপে লিখুন..."></textarea>
+<label for="time">যোগাযোগের সুবিধাজনক সময়</label><select id="time" name="time"><option value="যেকোনো সময়">যেকোনো সময়</option><option>সকাল</option><option>দুপুর</option><option>বিকেল</option><option>সন্ধ্যা</option></select>
+<button class="btn" type="submit">WhatsApp-এ বুকিং পাঠান →</button>
+<p class="privacy">আপনার তথ্য WhatsApp মেসেজে পাঠানোর আগে আপনি নিজে দেখে Send করবেন।</p>
+<div class="note">নোট: এটি অনলাইন বুকিং অনুরোধ। সার্ভিসের সময়, চার্জ ও প্রাপ্যতা WhatsApp-এ নিশ্চিত করা হবে।</div>
+</form></div></main>
+<footer>© <span id="year"></span> AFNAN IT SOLUTIONS · Technology. Trust. Excellence.</footer>
+<script>
+const params=new URLSearchParams(location.search);
+const requested=params.get('service');
+const select=document.getElementById('service');
+if(requested){const match=[...select.options].find(o=>o.text.toLowerCase()===requested.replaceAll('&amp;','&').toLowerCase() || o.value.toLowerCase()===requested.toLowerCase());if(match)select.value=match.value;}
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const msg=`Assalamu Alaikum, AFNAN IT SOLUTIONS.%0A%0A*Service Booking Request*%0AService: ${encodeURIComponent(v('service'))}%0AName: ${encodeURIComponent(v('name'))}%0APhone: ${encodeURIComponent(v('phone'))}%0AArea: ${encodeURIComponent(v('area'))}%0ADetails: ${encodeURIComponent(v('details')||'Not provided')}%0APreferred time: ${encodeURIComponent(v('time'))}`;
+ location.href='https://wa.me/8801322315177?text='+msg;
+});
+</script>
+</body></html>

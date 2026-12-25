@@ -1,0 +1,62 @@
+backend:
+  name: turbo-github
+  turbo_site_id: YOUR_TURBO_SITE_ID
+  branch: main
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+site_url: https://magnificent-shortbread-98074e.netlify.app
+display_url: https://magnificent-shortbread-98074e.netlify.app
+
+collections:
+  - name: "services"
+    label: "Services"
+    files:
+      - name: "service-list"
+        label: "Service List"
+        file: "content/services.json"
+        format: "json"
+        fields:
+          - label: "Services"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Service Name", name: "name", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Icon (emoji or symbol)", name: "icon", widget: "string", required: false }
+              - { label: "Booking Service Name", name: "booking", widget: "string", hint: "Keep this matching the booking form option." }
+              - { label: "Show on Website", name: "enabled", widget: "boolean", default: true }
+
+  - name: "gallery"
+    label: "Gallery / Before After"
+    files:
+      - name: "gallery-list"
+        label: "Work Photos"
+        file: "content/gallery.json"
+        format: "json"
+        fields:
+          - label: "Photos"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Photo Title", name: "title", widget: "string" }
+              - { label: "Image", name: "image", widget: "image" }
+              - { label: "Caption", name: "caption", widget: "text", required: false }
+
+  - name: "reviews"
+    label: "Customer Reviews"
+    files:
+      - name: "review-list"
+        label: "Reviews"
+        file: "content/reviews.json"
+        format: "json"
+        fields:
+          - label: "Customer Reviews"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Customer Name", name: "customer", widget: "string" }
+              - { label: "Review", name: "review", widget: "text" }
+              - { label: "Service", name: "service", widget: "string", required: false }
+              - { label: "Show on Website", name: "enabled", widget: "boolean", default: true }

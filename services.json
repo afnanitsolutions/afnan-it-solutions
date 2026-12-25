@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "name": "Desktop Repair",
+      "description": "ডেস্কটপ কম্পিউটারের হার্ডওয়্যার সমস্যা নির্ণয়, মেরামত ও আপগ্রেড।",
+      "icon": "▣",
+      "booking": "Desktop Repair",
+      "enabled": true
+    },
+    {
+      "name": "Laptop Repair",
+      "description": "ল্যাপটপের হার্ডওয়্যার, পারফরম্যান্স ও প্রয়োজনীয় টেকনিক্যাল সাপোর্ট।",
+      "icon": "▱",
+      "booking": "Laptop Repair",
+      "enabled": true
+    },
+    {
+      "name": "Printer Service",
+      "description": "প্রিন্টার সমস্যা সমাধান, সেটআপ, শেয়ারিং ও নিয়মিত মেইনটেন্যান্স।",
+      "icon": "▤",
+      "booking": "Printer Service",
+      "enabled": true
+    },
+    {
+      "name": "CCTV Installation",
+      "description": "বাসা ও অফিসের নিরাপত্তার জন্য CCTV ক্যামেরা ইনস্টলেশন ও সেটআপ।",
+      "icon": "◉",
+      "booking": "CCTV Installation",
+      "enabled": true
+    },
+    {
+      "name": "Office Networking",
+      "description": "অফিস নেটওয়ার্ক, LAN, Wi-Fi ও কম্পিউটার সংযোগের সমাধান।",
+      "icon": "⌁",
+      "booking": "Office Networking",
+      "enabled": true
+    },
+    {
+      "name": "Windows & Software",
+      "description": "Windows ইনস্টলেশন, প্রয়োজনীয় সফটওয়্যার সেটআপ ও ট্রাবলশুটিং।",
+      "icon": "⚙",
+      "booking": "Windows & Software",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+AFNAN IT SOLUTIONS website update. Upload this ZIP to Netlify as a new deploy. Includes index.html and booking.html. Service cards open booking.html with service preselected. Form prepares a WhatsApp booking message to 01322315177; customer reviews and sends it in WhatsApp.
