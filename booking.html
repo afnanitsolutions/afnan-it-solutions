@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#d92378">
+<meta name="theme-color" content="#102d63">
 <meta name="description" content="AFNAN IT SOLUTIONS service booking form.">
 <title>Service Booking | AFNAN IT SOLUTIONS</title>
 
@@ -14,19 +14,20 @@
 
 <style>
 :root{
---pink:#d92378;
---deep:#b81762;
---pale:#fff0f6;
---ink:#24212a;
---muted:#716b75;
---line:#f1e3ea;
+--blue:#0878d1;
+--navy:#102d63;
+--deep:#09204b;
+--pale:#edf5ff;
+--ink:#202633;
+--muted:#687386;
+--line:#dce7f5;
 }
 
 *{box-sizing:border-box}
 
 body{
 margin:0;
-background:linear-gradient(135deg,#fff3f8,#fffdfb 65%);
+background:linear-gradient(135deg,#edf5ff,#ffffff 65%);
 font-family:'Hind Siliguri',sans-serif;
 color:var(--ink);
 line-height:1.6;
@@ -36,10 +37,10 @@ min-height:100vh;
 .wrap{width:min(760px,92%);margin:auto}
 
 .top{
-background:#fff4d7;
-color:#76551c;
+background:var(--navy);
+color:white;
 text-align:center;
-padding:7px;
+padding:8px;
 font-size:13px;
 font-weight:600;
 }
@@ -74,20 +75,23 @@ display:block;
 .brand strong{
 display:block;
 font:800 15px Inter,sans-serif;
+color:var(--navy);
 }
 
 .brand small{
 display:block;
-color:#777;
+color:var(--muted);
 font-size:11px;
 }
 
 .back{
-color:var(--pink);
+color:var(--blue);
 font-weight:700;
 text-decoration:none;
 font-size:14px;
 }
+
+.back:hover{color:var(--deep)}
 
 main{padding:42px 0 60px}
 
@@ -99,8 +103,8 @@ margin-bottom:23px;
 .pill{
 display:inline-block;
 background:white;
-border:1px solid #f2d3e1;
-color:var(--pink);
+border:1px solid var(--line);
+color:var(--navy);
 border-radius:30px;
 padding:5px 13px;
 font-size:13px;
@@ -111,6 +115,7 @@ font-weight:700;
 font-size:clamp(29px,5vw,40px);
 line-height:1.2;
 margin:13px 0 7px;
+color:var(--navy);
 }
 
 .intro p{
@@ -123,12 +128,13 @@ background:white;
 border:1px solid var(--line);
 border-radius:23px;
 padding:clamp(20px,5vw,34px);
-box-shadow:0 16px 40px #4a1c310d;
+box-shadow:0 16px 40px #102d6310;
 }
 
 .formbox h2{
 font-size:21px;
 margin:0 0 5px;
+color:var(--navy);
 }
 
 .hint{
@@ -144,22 +150,24 @@ font-size:14px;
 margin:14px 0 6px;
 }
 
-.required{color:var(--pink)}
+.required{color:var(--blue)}
 
 input,select,textarea{
 width:100%;
-border:1px solid #e9dce3;
+border:1px solid var(--line);
 border-radius:12px;
 padding:13px 14px;
 font:16px 'Hind Siliguri',sans-serif;
 color:var(--ink);
-background:#fffdfd;
+background:#fbfdff;
 outline:none;
+transition:.2s;
 }
 
 input:focus,select:focus,textarea:focus{
-border-color:var(--pink);
-box-shadow:0 0 0 3px #d9237818;
+border-color:var(--blue);
+box-shadow:0 0 0 3px #0878d118;
+background:white;
 }
 
 textarea{
@@ -180,37 +188,42 @@ display:flex;
 justify-content:center;
 align-items:center;
 gap:8px;
-background:var(--pink);
+background:var(--navy);
 color:white;
 padding:14px 20px;
 border-radius:30px;
 font:700 16px 'Hind Siliguri',sans-serif;
 margin-top:22px;
 cursor:pointer;
-box-shadow:0 8px 20px #d9237829;
+box-shadow:0 8px 20px #102d6329;
+transition:.2s;
 }
 
-.btn:hover{background:var(--deep)}
+.btn:hover{
+background:var(--blue);
+transform:translateY(-1px);
+}
 
 .privacy{
 font-size:12px;
-color:#817985;
+color:var(--muted);
 text-align:center;
 margin:12px 0 0;
 }
 
 .note{
 background:var(--pale);
+border:1px solid var(--line);
 border-radius:13px;
 padding:12px 14px;
 font-size:13px;
-color:#795268;
+color:var(--navy);
 margin-top:17px;
 }
 
 footer{
 text-align:center;
-color:#8b848c;
+color:var(--muted);
 font-size:12px;
 padding:0 0 25px;
 }
@@ -241,11 +254,9 @@ AFNAN IT SOLUTIONS — Home &amp; Office IT Services
 <div class="wrap nav">
 
 <a class="brand" href="index.html">
-<img
-class="logo-img"
+<img class="logo-img"
 src="uploads/afnan-logo.png"
-alt="AFNAN IT SOLUTIONS Logo"
->
+alt="AFNAN IT SOLUTIONS Logo">
 <span>
 <strong>AFNAN IT SOLUTIONS</strong>
 <small>Technology. Trust. Excellence.</small>
