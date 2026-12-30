@@ -1,51 +1,35 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#071d49">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b2454">
 <title>AFNAN IT SOLUTIONS | Digital Card</title>
 <style>
-:root{--navy:#071d49;--blue:#1677df;--ink:#10203d;--muted:#64748b;--line:#e5eaf2}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;padding:28px 16px;background:linear-gradient(145deg,#eef4ff,#f8fbff 55%,#e9f0fb);font-family:Arial,Helvetica,sans-serif;color:var(--ink);display:flex;align-items:center;justify-content:center}
-.card{width:min(100%,430px);background:#fff;border:1px solid #e7edf6;border-radius:26px;overflow:hidden;box-shadow:0 18px 55px rgba(7,29,73,.13)}
-.hero{background:var(--navy);color:#fff;text-align:center;padding:30px 22px 26px}
-.logo{width:150px;max-width:55%;height:auto;display:block;margin:0 auto 15px;border-radius:10px;background:#fff;padding:5px}
-h1{font-size:23px;letter-spacing:.7px;margin:0 0 7px}
-.tag{font-size:13px;color:#dbe8ff;letter-spacing:.3px;margin:0}
-.sub{font-size:12px;color:#b8d1fa;margin:13px 0 0}
-.actions{padding:24px;display:grid;gap:12px}
-.action{display:flex;align-items:center;gap:14px;padding:16px 17px;border:1px solid var(--line);border-radius:15px;text-decoration:none;color:var(--ink);font-weight:700;transition:.15s}
-.action:active{transform:scale(.99)}
-.icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#edf4ff;color:var(--navy);font-size:22px;flex:none}
-.action small{display:block;font-weight:400;color:var(--muted);font-size:12px;margin-top:4px}
-.arrow{margin-left:auto;color:#8a9ab2;font-size:20px}
-.note{text-align:center;color:var(--muted);font-size:12px;padding:0 22px 22px;line-height:1.5}
-footer{background:#f6f8fc;border-top:1px solid var(--line);padding:15px;text-align:center;color:#687891;font-size:11px}
-</style>
-</head>
-<body>
-<main class="card">
-  <header class="hero">
-    <img class="logo" src="https://afnanitsolutions.github.io/uploads/afnan-logo.png" alt="AFNAN IT SOLUTIONS logo">
-    <h1>AFNAN IT SOLUTIONS</h1>
-    <p class="tag">Technology. Trust. Excellence.</p>
-    <p class="sub">Your Trusted IT Partner</p>
-  </header>
-  <section class="actions" aria-label="Contact links">
-    <a class="action" href="https://www.facebook.com/afnanitsolutions" target="_blank" rel="noopener">
-      <span class="icon">f</span><span>Facebook<small>Visit our Facebook Page</small></span><span class="arrow">›</span>
-    </a>
-    <a class="action" href="https://wa.me/8801322315177" target="_blank" rel="noopener">
-      <span class="icon">☏</span><span>WhatsApp<small>Chat with AFNAN IT SOLUTIONS</small></span><span class="arrow">›</span>
-    </a>
-    <a class="action" href="https://afnanitsolutions.github.io/" target="_blank" rel="noopener">
-      <span class="icon">⌂</span><span>Official Website<small>Explore our IT services</small></span><span class="arrow">›</span>
-    </a>
-  </section>
-  <p class="note">Desktop &amp; Laptop Repair · Printer Service · CCTV Installation<br>Office Networking · Home &amp; Office IT Support</p>
-  <footer>© AFNAN IT SOLUTIONS · Dhaka, Bangladesh</footer>
-</main>
-</body>
-</html>
+*{box-sizing:border-box}body{margin:0;padding:22px 14px;background:linear-gradient(145deg,#eaf2ff,#fff);font-family:Arial,sans-serif;color:#14264a}
+.wrap{max-width:460px;margin:auto;background:#fff;border:1px solid #dce7f7;border-radius:24px;overflow:hidden;box-shadow:0 16px 40px #0b24541c}
+header{background:#0b2454;color:white;text-align:center;padding:30px 18px}
+.logo{font-size:30px;font-weight:800;letter-spacing:2px}.sub{letter-spacing:2px;font-size:13px}.tag{font-style:italic;color:#dcecff;margin-top:12px;font-size:13px}
+main{padding:24px 20px}.intro{text-align:center;margin-bottom:18px}.intro h2{font-size:19px;color:#0b2454;margin:0 0 5px}.intro p{font-size:13px;color:#68768e;margin:0}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.btn{display:flex;align-items:center;gap:9px;min-height:62px;padding:12px 10px;border-radius:13px;background:#eef5ff;border:1px solid #d7e6fb;text-decoration:none;color:#0b2454;font-size:13px;font-weight:bold}.btn.primary{background:#0b2454;color:white;border-color:#0b2454}.ico{display:grid;place-items:center;width:32px;height:32px;flex:0 0 32px;border-radius:9px;background:white;color:#0b2454;font-size:17px}
+h3{font-size:15px;color:#0b2454;margin:23px 0 10px}.services{display:grid;grid-template-columns:1fr 1fr;gap:8px}.service{background:#f7f9fd;border:1px solid #e7edf7;border-radius:9px;padding:9px;font-size:12px;line-height:1.35}.service b{color:#1476dc;margin-right:5px}
+.contact{text-align:center;margin-top:17px;padding:13px;background:#f7f9fd;border-radius:12px;font-size:12px;line-height:1.8}.contact a{color:#0b2454;font-weight:bold;text-decoration:none}footer{text-align:center;color:#7b879b;font-size:11px;padding:0 10px 18px}
+@media(max-width:350px){.actions,.services{grid-template-columns:1fr}}
+</style></head>
+<body><div class="wrap">
+<header><div class="logo">AFNAN</div><div class="sub">IT SOLUTIONS</div><div class="tag">Technology. Trust. Excellence.</div></header>
+<main><div class="intro"><h2>How Can We Help You?</h2><p>Your trusted IT partner for home and office.</p></div>
+<div class="actions">
+<a class="btn primary" href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0AVERSION%3A3.0%0AFN%3AAFNAN%20IT%20SOLUTIONS%0AORG%3AAFNAN%20IT%20SOLUTIONS%0ATITLE%3AFounder%20%26%20IT%20Consultant%0ATEL%3BTYPE%3DCELL%3A%2B8801322315177%0AEMAIL%3Aafnanitsolutions%40gmail.com%0AURL%3Ahttps%3A%2F%2Fafnanitsolutions.github.io%2F%0AEND%3AVCARD" download="AFNAN-IT-SOLUTIONS.vcf"><span class="ico">👤</span>Save Contact</a>
+<a class="btn primary" href="https://wa.me/8801322315177?text=Hello%20AFNAN%20IT%20SOLUTIONS%2C%20I%20would%20like%20to%20book%20a%20service."><span class="ico">📅</span>Book a Service</a>
+<a class="btn" href="#services"><span class="ico">🛠️</span>Our Services</a>
+<a class="btn" href="https://wa.me/8801322315177"><span class="ico">💬</span>WhatsApp</a>
+<a class="btn" href="https://www.facebook.com/afnanitsolutions"><span class="ico">f</span>Facebook</a>
+<a class="btn" href="https://afnanitsolutions.github.io/"><span class="ico">🌐</span>Website</a>
+</div>
+<h3 id="services">Our Services</h3><div class="services">
+<div class="service"><b>✓</b>Desktop &amp; Laptop Repair</div><div class="service"><b>✓</b>Windows &amp; Software Installation</div>
+<div class="service"><b>✓</b>Printer Repair &amp; Maintenance</div><div class="service"><b>✓</b>CCTV Installation</div>
+<div class="service"><b>✓</b>Office Networking &amp; Wi-Fi</div><div class="service"><b>✓</b>Corporate IT Support</div>
+<div class="service"><b>✓</b>Home &amp; Office IT Services</div></div>
+<div class="contact"><b>AFNAN IT SOLUTIONS</b><br>Call / WhatsApp: <a href="tel:+8801322315177">01322315177</a><br>Email: <a href="mailto:afnanitsolutions@gmail.com">afnanitsolutions@gmail.com</a></div>
+</main><footer>Technology. Trust. Excellence.</footer></div></body></html>
