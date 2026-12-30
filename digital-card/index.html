@@ -1,136 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#071b45">
-  <title>AFNAN IT SOLUTIONS | Digital Visiting Card</title>
-  <style>
-    :root { --navy:#071b45; --blue:#1769d2; --light:#eef5ff; --ink:#14213d; }
-    * { box-sizing:border-box; }
-    body { margin:0; padding:24px 14px; background:linear-gradient(145deg,#eaf1fb,#fff 55%,#e7efff); color:var(--ink); font-family:Arial,Helvetica,sans-serif; }
-    .card { width:min(100%,430px); margin:0 auto; overflow:hidden; border-radius:24px; background:#fff; box-shadow:0 18px 55px rgba(7,27,69,.16); }
-    .hero { position:relative; padding:30px 22px 26px; color:#fff; text-align:center; background:linear-gradient(135deg,#061638,#0b3476 72%,#1769d2); }
-    .hero:after { content:""; position:absolute; width:240px; height:130px; border:2px solid rgba(255,255,255,.16); border-radius:50%; right:-85px; bottom:-65px; transform:rotate(-22deg); }
-    .brand { font-size:31px; font-weight:800; letter-spacing:2px; }
-    .sub { margin-top:5px; font-size:13px; letter-spacing:2.2px; }
-    .tag { margin-top:12px; font-size:12px; opacity:.88; }
-    .content { padding:23px 22px 25px; text-align:center; }
-    h1 { margin:0; color:var(--navy); font-size:22px; }
-    .role { margin:7px 0 18px; color:#54709a; font-size:14px; font-weight:600; }
-    .actions { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-    a.btn { display:flex; align-items:center; justify-content:center; min-height:46px; padding:11px 10px; border-radius:12px; background:var(--navy); color:white; text-decoration:none; font-size:13px; font-weight:700; }
-    a.btn.primary { background:var(--blue); }
-    a.btn.light { background:var(--light); color:var(--navy); }
-    .full { grid-column:1/-1; }
-    .section { margin-top:23px; text-align:left; }
-    .section h2 { margin:0 0 12px; color:var(--navy); font-size:15px; }
-    ul { margin:0; padding:0; list-style:none; display:grid; gap:9px; }
-    li { position:relative; padding-left:22px; color:#40516f; font-size:13px; line-height:1.35; }
-    li:before { content:"✓"; position:absolute; left:0; color:var(--blue); font-weight:800; }
-    .contact { margin-top:20px; padding:14px; border-radius:14px; background:#f4f7fc; text-align:left; font-size:13px; line-height:1.9; overflow-wrap:anywhere; }
-    .contact a { color:#174f9d; text-decoration:none; }
-    .foot { padding:13px; background:#f7f9fd; color:#71809a; text-align:center; font-size:11px; }
-    .note { margin:12px 0 0; color:#75839a; font-size:11px; line-height:1.45; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102957">
+<title>AFNAN IT SOLUTIONS | Digital Visiting Card</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:22px 14px;background:#edf4ff;font-family:Arial,Helvetica,sans-serif;color:#102957}
+.card{max-width:430px;margin:auto;background:#fff;border-radius:25px;overflow:hidden;box-shadow:0 12px 38px rgba(16,41,87,.13)}
+.hero{height:265px;background:#102957;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.brand{font-size:54px;font-weight:800;letter-spacing:2px;line-height:1.1}
+.sub{font-size:23px;letter-spacing:3px;margin-top:6px}
+.tag{font-size:17px;font-style:italic;margin-top:24px;color:#dbe9ff}
+.content{padding:46px 25px 28px}
+h1{text-align:center;font-size:27px;margin:0 0 10px;color:#102957}
+.subtitle{text-align:center;color:#7c8798;font-size:18px;margin:0 0 36px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.action{min-height:118px;border-radius:22px;display:flex;align-items:center;gap:14px;padding:16px 17px;text-decoration:none;font-size:19px;font-weight:700;line-height:1.2;color:#102957;background:#eef5ff;border:1px solid #d9e4f4}
+.action.dark{background:#102957;color:#fff;border:0}
+.ico{width:60px;height:60px;flex:0 0 60px;border-radius:16px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:30px}
+.section-title{font-size:22px;margin:44px 0 20px}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.service{background:#f7f9fc;border:1px solid #e2e7ee;border-radius:17px;padding:17px 15px;font-size:17px;line-height:1.45;color:#172b4d;min-height:90px}
+.service:before{content:"✓";color:#2581c9;font-weight:bold;margin-right:8px}
+.contact{margin-top:25px;padding:16px;border-radius:15px;background:#f4f7fc;font-size:14px;line-height:1.8;overflow-wrap:anywhere}
+.contact a{color:#164d9b;text-decoration:none}
+@media(max-width:370px){.action{padding:12px 10px;gap:9px;font-size:16px}.ico{width:48px;height:48px;flex-basis:48px;font-size:25px}.content{padding-left:18px;padding-right:18px}}
+</style>
 </head>
 <body>
-  <main class="card">
-    <header class="hero">
-      <div class="brand">AFNAN</div>
-      <div class="sub">IT SOLUTIONS</div>
-      <div class="tag">Technology. Trust. Excellence.</div>
-    </header>
-    <section class="content">
-      <h1>Md. Araf Ahamed Shohag</h1>
-      <div class="role">Founder &amp; IT Consultant</div>
-      <div class="actions">
-        <a class="btn primary full" id="saveContact" href="#">＋ Save Contact</a>
-        <a class="btn full" href="https://wa.me/8801322315177?text=Assalamu%20Alaikum%2C%20I%20need%20IT%20service." target="_blank" rel="noopener">Book a Service on WhatsApp</a>
-        <a class="btn light" href="tel:+8801322315177">Call Now</a>
-        <a class="btn light" href="https://wa.me/8801322315177" target="_blank" rel="noopener">WhatsApp</a>
-        <a class="btn light" href="https://www.facebook.com/afnanitsolutions" target="_blank" rel="noopener">Facebook</a>
-        <a class="btn light" href="https://afnanitsolutions.github.io/" target="_blank" rel="noopener">Website</a>
-      </div>
-
-      <div class="section">
-        <h2>Our Services</h2>
-        <ul>
-          <li>Desktop &amp; Laptop Repair</li>
-          <li>Windows &amp; Software Installation</li>
-          <li>Printer Repair &amp; Maintenance</li>
-          <li>CCTV Installation</li>
-          <li>Office Networking &amp; Wi-Fi</li>
-          <li>Corporate IT Support</li>
-          <li>Home &amp; Office IT Services</li>
-        </ul>
-      </div>
-
-      <div class="contact">
-        <strong>Call / WhatsApp:</strong> <a href="tel:+8801322315177">01322315177</a><br>
-        <strong>Email:</strong> <a href="mailto:afnanitsolutions@gmail.com">afnanitsolutions@gmail.com</a><br>
-        <strong>Website:</strong> <a href="https://afnanitsolutions.github.io/">afnanitsolutions.github.io</a>
-      </div>
-      <p class="note">Save Contact চাপলে Android ফোনে Contacts অ্যাপে নতুন contact যোগ করার স্ক্রিন খোলার চেষ্টা করবে। ব্রাউজার/ফোন সমর্থন না করলে নিচের বিকল্প থেকে contact file খুলতে হবে।</p>
-      <a class="btn light full" id="vcfFallback" href="#">Download contact file (backup)</a>
-    </section>
-    <footer class="foot">AFNAN IT SOLUTIONS · Technology. Trust. Excellence.</footer>
-  </main>
-
+<main class="card">
+<header class="hero">
+<div class="brand">AFNAN</div>
+<div class="sub">IT SOLUTIONS</div>
+<div class="tag">Technology. Trust. Excellence.</div>
+</header>
+<section class="content">
+<h1>How Can We Help You?</h1>
+<p class="subtitle">Your trusted IT partner for home and office.</p>
+<nav class="actions">
+<a class="action dark" id="saveContact" href="#"><span class="ico">👤</span><span>Save<br>Contact</span></a>
+<a class="action dark" href="https://wa.me/8801322315177?text=Assalamu%20Alaikum%2C%20I%20want%20to%20book%20an%20IT%20service." target="_blank" rel="noopener"><span class="ico">📅</span><span>Book a<br>Service</span></a>
+<a class="action" href="#services"><span class="ico">🛠️</span><span>Our Services</span></a>
+<a class="action" href="https://wa.me/8801322315177" target="_blank" rel="noopener"><span class="ico">💬</span><span>WhatsApp</span></a>
+<a class="action" href="https://www.facebook.com/afnanitsolutions" target="_blank" rel="noopener"><span class="ico">f</span><span>Facebook</span></a>
+<a class="action" href="https://afnanitsolutions.github.io/" target="_blank" rel="noopener"><span class="ico">🌐</span><span>Website</span></a>
+</nav>
+<h2 class="section-title" id="services">Our Services</h2>
+<div class="services">
+<div class="service">Desktop &amp; Laptop Repair</div>
+<div class="service">Windows &amp; Software Installation</div>
+<div class="service">Printer Repair &amp; Maintenance</div>
+<div class="service">CCTV Installation</div>
+<div class="service">Office Networking &amp; Wi-Fi</div>
+<div class="service">Corporate IT Support</div>
+<div class="service">Home &amp; Office IT Services</div>
+</div>
+<div class="contact">
+<strong>Md. Araf Ahamed Shohag</strong><br>
+Founder &amp; IT Consultant<br>
+Call / WhatsApp: <a href="tel:+8801322315177">01322315177</a><br>
+Email: <a href="mailto:afnanitsolutions@gmail.com">afnanitsolutions@gmail.com</a>
+</div>
+</section>
+</main>
 <script>
-(function () {
-  const contact = {
-    name: "Md. Araf Ahamed Shohag",
-    phone: "+8801322315177",
-    email: "afnanitsolutions@gmail.com",
-    org: "AFNAN IT SOLUTIONS",
-    title: "Founder & IT Consultant",
-    website: "https://afnanitsolutions.github.io/"
-  };
-
-  function escVCard(value) {
-    return String(value).replace(/\\/g, "\\\\").replace(/,/g, "\\,").replace(/;/g, "\\;").replace(/\n/g, "\\n");
-  }
-  const vcf = [
-    "BEGIN:VCARD", "VERSION:3.0",
-    "FN:" + escVCard(contact.name),
-    "N:Ahamed Shohag;Md. Araf;;;",
-    "ORG:" + escVCard(contact.org),
-    "TITLE:" + escVCard(contact.title),
-    "TEL;TYPE=CELL,VOICE:" + contact.phone,
-    "EMAIL;TYPE=INTERNET:" + contact.email,
-    "URL:" + contact.website,
-    "END:VCARD"
-  ].join("\r\n");
-
-  const backup = document.getElementById("vcfFallback");
-  const blobUrl = URL.createObjectURL(new Blob([vcf], {type:"text/vcard;charset=utf-8"}));
-  backup.href = blobUrl;
-  backup.download = "AFNAN_IT_SOLUTIONS_Contact.vcf";
-
-  document.getElementById("saveContact").addEventListener("click", function (event) {
-    event.preventDefault();
-    const params = new URLSearchParams();
-    params.set("name", contact.name);
-    params.set("phone", contact.phone);
-    params.set("email", contact.email);
-    params.set("company", contact.org);
-    params.set("title", contact.title);
-    params.set("website", contact.website);
-    const intent = "intent://contacts/people/#Intent;action=android.intent.action.INSERT;type=vnd.android.cursor.dir/contact;" +
-      "S.name=" + encodeURIComponent(contact.name) + ";" +
-      "S.phone=" + encodeURIComponent(contact.phone) + ";" +
-      "S.email=" + encodeURIComponent(contact.email) + ";" +
-      "S.company=" + encodeURIComponent(contact.org) + ";" +
-      "S.job_title=" + encodeURIComponent(contact.title) + ";" +
-      "end";
-    window.location.href = intent;
-    // Keep a visible fallback for browsers that block Android intent URLs.
-    setTimeout(function () {
-      const msg = document.getElementById("saveContact");
-      msg.textContent = "＋ Save Contact (if not opened, use backup below)";
-    }, 1400);
-  });
+(function(){
+ const data={name:"Md. Araf Ahamed Shohag",phone:"+8801322315177",email:"afnanitsolutions@gmail.com",company:"AFNAN IT SOLUTIONS",title:"Founder & IT Consultant"};
+ const button=document.getElementById("saveContact");
+ const intent="intent://contacts/people/#Intent;action=android.intent.action.INSERT;type=vnd.android.cursor.dir/contact;S.name="+encodeURIComponent(data.name)+";S.phone="+encodeURIComponent(data.phone)+";S.email="+encodeURIComponent(data.email)+";S.company="+encodeURIComponent(data.company)+";S.job_title="+encodeURIComponent(data.title)+";end";
+ button.addEventListener("click",function(e){e.preventDefault();window.location.href=intent;});
 })();
 </script>
 </body>
